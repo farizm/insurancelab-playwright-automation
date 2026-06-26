@@ -1,11 +1,12 @@
 # InsuranceLab Playwright Automation Framework
 
+[![Playwright CI](https://github.com/farizm/insurancelab-playwright-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/farizm/insurancelab-playwright-automation/actions/workflows/playwright.yml)
+
 Domain-focused Playwright automation portfolio simulating P&C insurance workflows.
 
 InsuranceLab demonstrates Commercial Property and General Liability quote and
-policy management coverage using the existing Playwright + TypeScript
-architecture from the original OrderLab project. It is a portfolio simulation,
-not a claim of real insurance production experience.
+policy management coverage using Playwright + TypeScript. It is a portfolio
+simulation, not a claim of real insurance production experience.
 
 The public demo target exposes InsuranceLab routes, selectors, and API paths for
 coverage discovery, quote building, application submission, quote tracking, and
@@ -114,10 +115,10 @@ npm run report
 
 ## Notes For Reviewers
 
-This repository intentionally keeps the original framework architecture:
+This repository intentionally keeps the framework architecture focused:
 Playwright config, fixtures, Page Objects, API clients, test data factories,
-contracts, GitHub Actions, and reporting remain recognizable. The change is a
-business-domain adaptation for a portfolio scenario, not a framework redesign.
+contracts, GitHub Actions, and reporting remain recognizable without adding a
+large custom abstraction layer.
 
 Architecture notes: [ARCHITECTURE.md](./ARCHITECTURE.md)  
 Test strategy: [TEST_STRATEGY.md](./TEST_STRATEGY.md)  
